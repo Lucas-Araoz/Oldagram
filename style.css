@@ -1,0 +1,144 @@
+/* CSS Reset y Variables de Diseño */
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --bg-color: #E5E5E5;
+    --card-bg: #FFFFFF;
+    --text-main: #000000;
+    --text-muted: #8E8E8E;
+    --border-color: #C6C6C6;
+    --font-family: 'Source Sans 3', sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-family);
+    color: var(--text-main);
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    padding: 20px 0;
+}
+
+
+.container {
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+}
+
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.logo {
+    height: 24px;
+    display: block;
+    width: 120px;
+}
+
+.user-avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+.feed {
+    display: block;
+}
+
+.post {
+    display: block;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+}
+
+.avatar {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 10px;
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.user-name {
+    font-size: 13px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.user-location {
+    font-size: 11px;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-top: 2px;
+}
+
+.post-img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+}
+
+
+.post-body {
+    padding: 15px;
+}
+
+.action-icons {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 12px;
+}
+
+.icon {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+
+.icon:hover {
+    opacity: 0.6;
+}
+
+.likes-count {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.comment {
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.comment-username {
+    font-weight: 700;
+    margin-right: 4px;
+}
